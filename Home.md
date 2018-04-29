@@ -18,7 +18,7 @@ The interaction between space and time tends to be compounded when calculating t
 * Compute percentiles for the simulated Chi-square statistic values;
 * Compare the Chi(observed) value with a percentile corresponding to a particular significance level.
 # **Deploying the Custom Python Script Tool in ArcGIS**
-![](Cluster-detection/img/knox.png)
+![spatio-temporal cluster arcpy](https://github.com/lealemseyoum/Cluster-detection/blob/master/img/knox.png)
 * _Input feature_ – the input table (dBase format) or feature class (shapefile or geodatabase feature class) containing the point events
 * _X field_ – the field containing the x-coordinates of the events. It is recommended to use projected (Cartesian) coordinates
 * _Y field_ – the field containing the y-coordinates of the events. It is recommended to use projected (Cartesian) coordinates
