@@ -17,7 +17,7 @@ The interaction between space and time tends to be compounded when calculating t
 * Calculate the Chi-square statistic for a number of data sets simulated under null hypothesis conditions i.e. no clustering;
 * Compute percentiles for the simulated Chi-square statistic values;
 * Compare the Chi(observed) value with a percentile corresponding to a particular significance level.
-**# Deploying the Custom Python Script Tool in ArcGIS**
+# **Deploying the Custom Python Script Tool in ArcGIS**
 ![](C:\Users\LMS\Pictures\knox.png)
 
 **Input feature** – the input table (dBase format) or feature class (shapefile or geodatabase feature class) containing the point events
