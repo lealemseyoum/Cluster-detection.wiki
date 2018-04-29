@@ -20,13 +20,13 @@ The interaction between space and time tends to be compounded when calculating t
 # **Deploying the Custom Python Script Tool in ArcGIS**
 ![](C:\Users\LMS\Pictures\knox.png)
 
-**Input feature** – the input table (dBase format) or feature class (shapefile or geodatabase feature class) containing the point events
-**X field** – the field containing the x-coordinates of the events. It is recommended to use projected (Cartesian) coordinates
-**Y field **– the field containing the y-coordinates of the events. It is recommended to use projected (Cartesian) coordinates
-**Time field** – the field containing the temporal information about the point events. Time must be measured as an integer or float variable. Formatted dates such as 11/06/01 or July 30, 2002 are not accepted. Supported units include hours, days, weeks, months and years.
-**ID field** – the field containing unique identifiers for the records contained in the input feature
+* _Input feature_ – the input table (dBase format) or feature class (shapefile or geodatabase feature class) containing the point events
+* _X field_ – the field containing the x-coordinates of the events. It is recommended to use projected (Cartesian) coordinates
+* _Y field_ – the field containing the y-coordinates of the events. It is recommended to use projected (Cartesian) coordinates
+* _Time field_ – the field containing the temporal information about the point events. Time must be measured as an integer or float variable. Formatted dates such as 11/06/01 or July 30, 2002 are not accepted. Supported units include hours, days, weeks, months and years.
+* _ID field_ – the field containing unique identifiers for the records contained in the input feature
 Number of iterations – the field containing the number of random Monte Carlo simulations to be performed. Only integer values are accepted.
-**# References**
+#**References**
 Levine, N. (2015) CrimeStat: A Spatial Statistics Program for the Analysis of Crime Incident Locations (v 4.02) User Manual, Ned Levine & Associates, Houston.
 Root, E. D. (2011) Introduction to Quantitative Methods Lecture Notes, University of Colorado, unpublished. 
 Tango, T. (2010) Statistical Methods for Disease Clustering, Springer, New York.
