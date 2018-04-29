@@ -26,7 +26,7 @@ The interaction between space and time tends to be compounded when calculating t
 * _Time field_ – the field containing the temporal information about the point events. Time must be measured as an integer or float variable. Formatted dates such as 11/06/01 or July 30, 2002 are not accepted. Supported units include hours, days, weeks, months and years.
 * _ID field_ – the field containing unique identifiers for the records contained in the input feature
 Number of iterations – the field containing the number of random Monte Carlo simulations to be performed. Only integer values are accepted.
-#**References**
+# **References**
 Levine, N. (2015) CrimeStat: A Spatial Statistics Program for the Analysis of Crime Incident Locations (v 4.02) User Manual, Ned Levine & Associates, Houston.
 Root, E. D. (2011) Introduction to Quantitative Methods Lecture Notes, University of Colorado, unpublished. 
 Tango, T. (2010) Statistical Methods for Disease Clustering, Springer, New York.
